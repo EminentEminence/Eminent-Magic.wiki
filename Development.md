@@ -949,5 +949,3 @@ A significant architectural change should update:
 - Any player-facing content documentation
 
 ---
-
-[Home](Home) | [Content](Content) | [Development](Development)
