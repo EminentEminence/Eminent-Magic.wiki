@@ -17,6 +17,7 @@ The current content focus is:
 - [Mana Attributes](#mana-attributes)
 - [Mana HUD](#mana-hud)
 - [Mana Skills Summary](#mana-skills-summary)
+- [Spell Selection and Control](#spell-selection-and-control)
 - [Active Perception](#active-perception)
 - [Barriers](#barriers)
 - [Controls](#controls)
@@ -85,6 +86,43 @@ It currently shows:
 
 The HUD is displayed during normal gameplay and updates from the player's
 current mana value.
+
+## Spell Selection and Control
+
+When the player is holding a compatible staff, the Core HUD can display
+information about the currently selected spell:
+
+- Spell name
+- Mana cost
+- Spell control
+- Spell strength
+
+### Selecting a spell
+
+The default key assigned to cycle through available spells is:
+
+```text
+V
+```
+
+The key mapping is present in the current Core configuration. The selection
+action still requires the spell-slot and staff systems to be connected to the
+input handler before it changes the selected spell in-game.
+
+### Changing spell control and strength
+
+The default controls are:
+
+| Action | Default key |
+| --- | --- |
+| Adjust spell strength | Hold `Z` and scroll |
+| Adjust spell control | Hold `X` and scroll |
+
+Scrolling up or down sends an adjustment request in the corresponding
+direction. The input bindings are present, but the current network handlers do
+not yet apply the requested changes to the selected spell.
+
+These controls can be changed through Minecraft's standard Controls menu.
 
 ## Mana Skills Summary
 
@@ -192,6 +230,9 @@ The current Core controls are:
 | --- | --- | --- |
 | Open Mana Skills Summary | `\` | Opens the player's mana attribute summary |
 | Toggle Active Perception | `C` | Enables or disables Active Perception |
+| Cycle selected spell | `V` | Assigned to cycling through available spells |
+| Adjust spell strength | Hold `Z` and scroll | Assigned to changing spell strength |
+| Adjust spell control | Hold `X` and scroll | Assigned to changing spell control |
 
 All listed keys can be changed through Minecraft's standard Controls menu.
 
@@ -203,6 +244,7 @@ The current player-facing Core content documented here consists of:
 - Mana spending and feedback
 - Mana HUD information
 - Mana Skills Summary
+- Spell information HUD
 - Active Perception
 - Barriers
 
@@ -210,5 +252,3 @@ Update this page when a new player-facing Core system is introduced and made
 available for normal gameplay.
 
 ---
-
-[Home](Home) | [Content](Content) | [Development](Development)
