@@ -499,7 +499,7 @@ stateDiagram-v2
 
 ### Barrier responsibilities
 
-The barrier system should document:
+The barrier system covers:
 
 - Barrier creation
 - Barrier geometry
